@@ -1,0 +1,137 @@
+:root {
+  /*primary*/
+  --Teal-500: hsl(179, 62%, 43%);
+  --Green-400: hsl(71, 73%, 54%);
+
+  /*neutral*/
+
+  --Teal-100: hsl(204, 43%, 93%);
+  --Gray-500: hsl(218, 22%, 67%);
+
+  /*weight*/
+  --w-400: 400;
+  --w-700: 700;
+
+  /*size*/
+  --size-p: 1rem;
+}
+@font-face {
+  font-family: "karla";
+  src: url("fonts/Karla/Karla-VariableFont_wght.ttf");
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  list-style: none;
+  text-decoration: none;
+}
+
+body {
+  background-color: var(--Teal-100);
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  font-family: "karla";
+}
+main {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 0.5rem;
+  background-color: white;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
+  text-align: left;
+  line-height: 1.5;
+}
+/*community section*/
+.community-title {
+  color: var(--Teal-500);
+}
+.green-title {
+  font-size: clamp(1.3rem, 2.2vw + 0.7rem, 1.5rem);
+  color: var(--Green-400);
+  font-size: clamp(0.9rem, 2vw + 0.6rem, 1.2rem);
+}
+.community-descrip {
+  color: var(--Gray-500);
+  font-size: clamp(0.8rem, 2vw + 0.5rem, 1rem);
+  font-weight: var(--w-400);
+}
+
+/*subs section*/
+.subs {
+  background-color: var(--Teal-500);
+  width: 100%;
+  color: var(--Teal-100);
+}
+.subs-title {
+  font-size: clamp(1.1rem, 2vw + 0.7rem, 1.2rem);
+}
+.price-container {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+.subs-price {
+  font-weight: var(--w-700);
+  font-size: clamp(1.5rem, 2.5vw + 1.2rem, 2rem);
+}
+
+.btn {
+  background-color: var(--Green-400);
+  color: var(--Teal-100);
+  font-weight: var(--w-700);
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.8rem 0.7rem;
+  font-size: 1rem;
+  box-shadow: 0 0 10px #3333;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+.btn:hover {
+  background-color: hsla(179, 62%, 43%, 0.5);
+}
+
+.why-us {
+  background-color: hsla(179, 62%, 43%, 0.8);
+  color: var(--Teal-100);
+  border-radius: 0 0 0.5rem 0.5rem;
+}
+.why-us-title {
+  font-size: clamp(1.1rem, 2vw + 0.7rem, 1.2rem);
+}
+.why-us-list {
+  font-size: clamp(0.8rem, 2vw + 0.5rem, 1rem);
+  font-weight: var(--w-400);
+}
+@media (min-width: 768px) {
+  main {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    max-width: 640px;
+    place-content: center;
+  }
+
+  .community {
+    grid-row: 1/2;
+    grid-column: 1/3;
+  }
+  .subs {
+    border-radius: 0 0 0 0.5rem;
+  }
+  .why-us {
+    border-radius: 0 0 0.5rem 0;
+  }
+}
